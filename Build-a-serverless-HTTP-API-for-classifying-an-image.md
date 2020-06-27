@@ -55,6 +55,10 @@ Step 5: Successfully deployed in Azure Function App
 
 Step 6: To execute the Azure Functions web, Copy the URL and paste it in the browser and you will be able to see the below screenshot as an output.
 
+```  
+https://pyminiconf.azurewebsites.net/api/ImageClassifier?img=https://raw.githubusercontent.com/AnbuMani27/AzureML-Python-Workshop/master/Resources/TestingImages/dog3.jpg
+```  
+
 ![alt text](https://github.com/AnbuMani27/AzureML-Python-Workshop/blob/master/Resources/Images/22.JPG) 
 
 Navigate to the Next Document: [Consume the API from a web app.](https://github.com/AnbuMani27/AzureML-Python-Workshop/wiki/Consume-the-API-from-a-web-app)
