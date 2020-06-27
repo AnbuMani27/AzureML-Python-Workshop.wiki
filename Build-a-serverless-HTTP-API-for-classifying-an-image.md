@@ -57,4 +57,4 @@ Step 6: To execute the Azure Functions web, Copy the URL and paste it in the bro
 
 ![alt text](https://github.com/AnbuMani27/AzureML-Python-Workshop/blob/master/Resources/Images/22.JPG) 
 
-
+Navigate to the Next Document: [Consume the API from a web app.](https://github.com/AnbuMani27/AzureML-Python-Workshop/wiki/Consume-the-API-from-a-web-app)
