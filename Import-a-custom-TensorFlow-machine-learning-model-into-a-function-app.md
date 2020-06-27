@@ -45,7 +45,8 @@ def main(req: func.HttpRequest) -> func.HttpResponse:
    In a browser, open the following URL to invoke the function with the URL of a dog image and confirm that the returned JSON classifies the image as a dog.
 
     ```
-    http://localhost:7071/api/classify?img=https://github.com/AnbuMani27/AzureML-Python-Workshop/blob/master/Resources/Testing%20Images/dog5.jpg
+    http://localhost:7071/api/ImageClassifier?img=https://raw.githubusercontent.com/AnbuMani27/AzureML-Python-Workshop/master/Resources/TestingImages/dog3.jpg
     ```    
+![alt text](https://github.com/AnbuMani27/AzureML-Python-Workshop/blob/master/Resources/Images/23.JPG)
 
-Navigate to next page: Build a serverless HTTP API for classifying an image as containing a dog or a cat
+Navigate to next page: [Build a serverless HTTP API for classifying an image as containing a dog or a cat](https://github.com/AnbuMani27/AzureML-Python-Workshop/wiki/Build-a-serverless-HTTP-API-for-classifying-an-image)
