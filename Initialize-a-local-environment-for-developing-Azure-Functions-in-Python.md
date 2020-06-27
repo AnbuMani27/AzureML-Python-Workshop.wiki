@@ -1,5 +1,5 @@
 
-Step 1 => Open Visual Studio Code, Then goto  **View=>Command palette** or **Ctrl+Shift+P**, Type Azure Function then select then the dropdown value for **Azure Function: Create New Function** 
+Step 1: Open Visual Studio Code, Then goto  **View=>Command palette** or **Ctrl+Shift+P**, Type Azure Function then select then the dropdown value for **Azure Function: Create New Function** 
     
 ![alt text](https://github.com/AnbuMani27/AzureML-Python-Workshop/blob/master/Resources/Images/7.png)
 
