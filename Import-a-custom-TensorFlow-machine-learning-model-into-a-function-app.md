@@ -46,7 +46,9 @@ def main(req: func.HttpRequest) -> func.HttpResponse:
 
     ```
     http://localhost:7071/api/ImageClassifier?img=https://raw.githubusercontent.com/AnbuMani27/AzureML-Python-Workshop/master/Resources/TestingImages/dog3.jpg
-    ```    
+    ```   
+###Output:-
+ 
 ![alt text](https://github.com/AnbuMani27/AzureML-Python-Workshop/blob/master/Resources/Images/23.JPG)
 
 Navigate to next page: [Build a serverless HTTP API for classifying an image as containing a dog or a cat](https://github.com/AnbuMani27/AzureML-Python-Workshop/wiki/Build-a-serverless-HTTP-API-for-classifying-an-image)
