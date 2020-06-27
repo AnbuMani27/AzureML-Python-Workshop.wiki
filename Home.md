@@ -20,7 +20,7 @@ In this session, you learn how to use Python, TensorFlow, and Azure Functions wi
 	> py --version
 
 Steps:
-1. [Initialize a local environment for developing Azure Functions in Python.](https://github.com/AnbuMani27/AzureML-Python-Workshop/wiki/Initialize-a-local-environment-for-developing-Azure-Functions-in-Python)
-2. Import a custom TensorFlow machine learning model into a function app.
-3. Build a serverless HTTP API for classifying an image as containing a dog or a cat.
-4. Consume the API from a web app.
+1. [Initialize a local environment for developing Azure Functions in Python.](https://github.com/AnbuMani27/AzureML-Python-Workshop/wiki/1.-Initialize-a-local-environment-for-developing-Azure-Functions-in-Python)
+2. Import a custom TensorFlow machine learning model into a function app.(https://github.com/AnbuMani27/AzureML-Python-Workshop/wiki/2.-Import-a-custom-TensorFlow-machine-learning-model-into-a-function-app)
+3. Build a serverless HTTP API for classifying an image as containing a dog or a cat.(https://github.com/AnbuMani27/AzureML-Python-Workshop/wiki/3.Build-a-serverless-HTTP-API-for-classifying-an-image)
+4. Consume the API from a web app.(https://github.com/AnbuMani27/AzureML-Python-Workshop/wiki/4.-Consume-the-API-from-a-web-app)
