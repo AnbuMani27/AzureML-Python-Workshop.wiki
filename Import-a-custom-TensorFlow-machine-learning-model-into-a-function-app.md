@@ -47,7 +47,7 @@ def main(req: func.HttpRequest) -> func.HttpResponse:
     ```
     http://localhost:7071/api/ImageClassifier?img=https://raw.githubusercontent.com/AnbuMani27/AzureML-Python-Workshop/master/Resources/TestingImages/dog3.jpg
     ```   
-###Output:-
+### Output
  
 ![alt text](https://github.com/AnbuMani27/AzureML-Python-Workshop/blob/master/Resources/Images/23.JPG)
 
