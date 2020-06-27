@@ -30,10 +30,23 @@ Sign in to the [Azure portal](https://portal.azure.com) with your Azure account.
 
 ![alt text](https://github.com/AnbuMani27/AzureML-Python-Workshop/blob/master/Resources/Images/6.JPG) 
 
-![alt text](https://github.com/AnbuMani27/AzureML-Python-Workshop/blob/master/Resources/Images/16.png) 
-![alt text](https://github.com/AnbuMani27/AzureML-Python-Workshop/blob/master/Resources/Images/16.png) 
-![alt text](https://github.com/AnbuMani27/AzureML-Python-Workshop/blob/master/Resources/Images/16.png) 
- 
+  
 
+## Deploy function app in Azure
+Step 1: Open Visual Studio Code, Navigate to **View=>Command palette or Ctrl+Shift+P**. Type Azure Function, then select **Azure Function: Deploy to Function App**
+
+![alt text](https://github.com/AnbuMani27/AzureML-Python-Workshop/blob/master/Resources/Images/16.png) 
+
+Step 2: After selecting the dropdown **Azure Function: Deploy to Function App**. It will ask you to **Sign in to Azure or Create a Free Azure Account**. Here we need to choose **Sign in to Azure** and it will redirect it to Azure portal for verification and it returns back to Visual Studio code.
+
+![alt text](https://github.com/AnbuMani27/AzureML-Python-Workshop/blob/master/Resources/Images/17.png) 
+
+Step 3: In the next step, Command palette will ask us to choose the Subscription of your Azure Account. Here, we need to select the subscription that has function app created. 
+
+![alt text](https://github.com/AnbuMani27/AzureML-Python-Workshop/blob/master/Resources/Images/18.png) 
+
+Step 4: In the next step, we need to choose a function app that we created in the Azure portal. 
+
+![alt text](https://github.com/AnbuMani27/AzureML-Python-Workshop/blob/master/Resources/Images/19.png) 
 
 
