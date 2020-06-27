@@ -51,7 +51,7 @@ Step 4: In the next step, we need to choose a function app that we created in th
 
 Step 5: Successfully deployed in Azure Function App
 
-![alt text](https://github.com/AnbuMani27/AzureML-Python-Workshop/blob/master/Resources/Images/23.JPG) 
+![alt text](https://github.com/AnbuMani27/AzureML-Python-Workshop/blob/master/Resources/Images/24.JPG) 
 
 Step 6: To execute the Azure Functions web, Copy the URL and paste it in the browser and you will be able to see the below screenshot as an output.
 
