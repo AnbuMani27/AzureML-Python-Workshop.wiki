@@ -1,5 +1,3 @@
-# Apply machine learning models in Azure Functions with Python and TensorFlow - Workshop
-
 In this session, you learn how to use Python, TensorFlow, and Azure Functions with a machine learning model to classify an image based on its contents. Because you do all work locally and create no Azure resources in the cloud, there is no cost to complete this tutorial.
 
     * Initialize a local environment for developing Azure Functions in Python.
